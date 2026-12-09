@@ -2,7 +2,7 @@
 
 Public metadata for [LeoniX Launcher](https://github.com/TheV1ld/LeoniX-Launcher). The client reads `catalog.json` directly from GitHub. No account, API token or dedicated catalog server is required.
 
-The initial catalog is empty. Only submit mods you own or have permission to distribute. Upload the DLL in your repository's GitHub Releases, then add an entry in `mods` with a pull request:
+Only submit mods you own or have permission to distribute. Upload the DLL in your repository's GitHub Releases, then add an entry in `mods` with a pull request:
 
 ```json
 {
