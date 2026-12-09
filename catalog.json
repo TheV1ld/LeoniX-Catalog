@@ -1,4 +1,16 @@
 {
   "schemaVersion": 1,
-  "mods": []
+  "mods": [
+    {
+      "id": "leonix.mod-menu",
+      "name": "LeoniX Mod Menu",
+      "description": "Мод-меню LeoniX. F5 — открыть меню, F8 — сбросить эффекты.",
+      "version": "0.1.0",
+      "author": "TheVild · Knoxeer",
+      "api": "leonix-hot-v1",
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/mod-menu-v0.1.0/LeoniX.ModMenu.dll",
+      "sha256": "f6594f8fce2155a65a9b07e8e5c7386e726de61a6a24ded814af5328c6a51c72",
+      "logo": "https://raw.githubusercontent.com/TheV1ld/LeoniX-Catalog/main/logos/leonix.png"
+    }
+  ]
 }
