@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "launcherApi": 1,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "includesModMenu": false,
   "files": [
     {
       "name": "LeoniX.Multiplayer.dll",
-      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.0/LeoniX.Multiplayer.dll",
-      "sha256": "745b2f7a9135ad89fc27b2ea7d5e3f02c5621d25943b0a91d2ad0c4454ff6efa"
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.1/LeoniX.Multiplayer.dll",
+      "sha256": "21cd9b4f6fa4c5fcea91ee20d4e9a076f1fc433147fe7a20d803e4aa45a3b6a5"
     },
     {
       "name": "LeoniX.Network.dll",
-      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.0/LeoniX.Network.dll",
-      "sha256": "0023a2823e7348596e17b5c1ecc664bbead71704ae29119f729921e58680bfc8"
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.1/LeoniX.Network.dll",
+      "sha256": "05ed68acbeb5200e3c0e9bb9bbac14a778e8786cb60e8295cfcee3959ca310ab"
     },
     {
       "name": "xinput1_4.dll",
-      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.0/xinput1_4.dll",
-      "sha256": "81510609236b77520a35d21456a0cb73efa60ecb660d3fc9933d1fc7822b25b8"
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.1/xinput1_4.dll",
+      "sha256": "11e99ad23336141a55e8165554c0b034738cf7f31107d2695a5fdc7dd2c2545b"
     }
   ]
 }
