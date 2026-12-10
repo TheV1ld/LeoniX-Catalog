@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "launcherApi": 1,
+  "version": "0.1.0",
+  "includesModMenu": false,
+  "files": [
+    {
+      "name": "LeoniX.Multiplayer.dll",
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.0/LeoniX.Multiplayer.dll",
+      "sha256": "745b2f7a9135ad89fc27b2ea7d5e3f02c5621d25943b0a91d2ad0c4454ff6efa"
+    },
+    {
+      "name": "LeoniX.Network.dll",
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.0/LeoniX.Network.dll",
+      "sha256": "0023a2823e7348596e17b5c1ecc664bbead71704ae29119f729921e58680bfc8"
+    },
+    {
+      "name": "xinput1_4.dll",
+      "download": "https://github.com/TheV1ld/LeoniX-Catalog/releases/download/multiplayer-v0.1.0/xinput1_4.dll",
+      "sha256": "81510609236b77520a35d21456a0cb73efa60ecb660d3fc9933d1fc7822b25b8"
+    }
+  ]
+}
